@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <header class="top">
@@ -32,6 +32,7 @@
     <div id="hint" class="hint">
       <p><b>38</b> أكلة مصرية، بسعراتها وبروتينها ونشوياتها ودهونها في الحصة، وطريقة الحساب مكتوبة في كل أكلة.</p>
     </div>
+    <div class="ocrpick"><button class="btn" id="openNearby" type="button">📍 أقرب مكان ليّا</button></div>
     <ul id="results" class="results"></ul>
     <p id="more" class="more" hidden></p>
     <div id="empty" class="empty" hidden>
@@ -60,5 +61,7 @@
 <script src="data.js"></script>
 <script src="app.js?v=9"></script>
 <script src="welcome.js?v=1"></script>
+<script>window.NEARBY={"title":"أقرب مطعم","kinds":[{"key":"restaurant","label":"مطعم","osm":["[\"amenity\"=\"restaurant\"]","[\"amenity\"=\"fast_food\"]"],"radius":1500}]};</script>
+<script src="nearby.js?v=1"></script>
 </body>
 </html>
